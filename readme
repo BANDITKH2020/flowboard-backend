@@ -1,0 +1,53 @@
+# FlowBoard 🚀
+
+**FlowBoard** คือระบบจัดการงานแบบ Kanban (SaaS Demo) ที่มาพร้อมกับ Workflow การอนุมัติเอกสาร/งาน (Submit → Approve/Reject) และระบบจัดการสิทธิ์ผู้ใช้งาน (RBAC).
+
+โปรเจกต์นี้พัฒนาขึ้นเพื่อศึกษาการทำ Full-Stack Web Application โดยใช้ **Go (Golang)** สำหรับ Backend และ **Next.js** สำหรับ Frontend
+
+---
+
+## 🛠 Tech Stack
+
+### Backend
+* **Language:** Go (Golang)
+* **Framework:** Fiber v2 (Express-style)
+* **Database:** SQLite (Development) / PostgreSQL (Production ready)
+* **ORM:** GORM
+* **Authentication:** JWT (JSON Web Tokens) & Bcrypt
+
+### Frontend (Coming Soon in Phase 2)
+* **Framework:** Next.js
+* **UI Library:** Tailwind CSS / Shadcn UI
+
+---
+
+## ✨ Features (ความสามารถของระบบ)
+
+### ✅ Completed (Phase 1)
+* [x] **Project Structure:** วางโครงสร้างโปรเจคแบบ Clean Architecture ย่อมๆ
+* [x] **Database:** เชื่อมต่อ SQLite และ Auto-migration
+* [x] **Authentication:**
+    * สมัครสมาชิก (Register) พร้อมการเข้ารหัสรหัสผ่าน (Hashing)
+    * เข้าสู่ระบบ (Login) และได้รับ JWT Token
+
+### 🚧 Roadmap (Phase 2-4)
+* [ ] **Project & Board:** สร้างโปรเจคและบอร์ด Kanban
+* [ ] **Task Management:** CRUD งาน (Create, Read, Update, Delete)
+* [ ] **Approval Workflow:** ระบบส่งอนุมัติ อนุมัติ และตีกลับงาน
+* [ ] **RBAC:** การจำกัดสิทธิ์ (Admin, Manager, User)
+* [ ] **Frontend:** Dashboard แสดงผลด้วย Next.js
+
+---
+
+## ⚙️ การติดตั้งและรันโปรเจค (Getting Started)
+
+### 1. Prerequisites
+ต้องติดตั้ง [Go](https://go.dev/dl/) (version 1.20+) ในเครื่องก่อน
+
+### 2. Installation
+Clone โปรเจคและติดตั้ง dependencies:
+
+```bash
+git clone repo..
+cd flowboard-backend
+go mod tidy
